@@ -1,3 +1,37 @@
 body {
     font-family: 'Times New Roman', Times, serif;
+    background-image: url(kepek/black.png);
+    margin: auto;
+}
+
+header {
+    size: 100%;
+    text-align: center;
+}
+
+nav {
+    background-color: rgb(50, 50, 50);
+    color: white;
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+}
+
+.tarolo {
+    background-color: white;
+    padding: 10px;
+}
+
+.kartya {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}
+
+aside img {
+    width: 500px;
+    height: 700px;
+}
+
+footer {
+    background-color: orange;
+    text-align: center;
 }
